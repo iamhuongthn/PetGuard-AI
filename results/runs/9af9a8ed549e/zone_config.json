@@ -1,0 +1,35 @@
+{
+  "polygon": [
+    [
+      0,
+      69
+    ],
+    [
+      415,
+      62
+    ],
+    [
+      419,
+      520
+    ],
+    [
+      4,
+      518
+    ]
+  ],
+  "label": "Floor or room area",
+  "zone_mode": "floor",
+  "size": [
+    960,
+    540
+  ],
+  "video_name": "6632874-hd_1920_1080_25fps.mp4",
+  "revision": 1,
+  "source_sha256": "e132f7c8e17956e9a473ab42ea879a70f3db23cfe812a662cfd3ea214169082d",
+  "weights": "yolov8s.pt",
+  "confidence": 0.35,
+  "imgsz": 960,
+  "confirm_frames": 5,
+  "clear_frames": 5,
+  "overlap_threshold": 0.2
+}

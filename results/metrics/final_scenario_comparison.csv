@@ -1,0 +1,6 @@
+run_id,scenario,samples,TP,TN,FP,FN,agreement,violation_recall,false_violation_rate,predicted_events
+1dcc1b569fe5,Mixed floor,50,8,40,0,2,0.96,0.8,0.0,1
+5d0653c6ce00,Dog on sofa,50,50,0,0,0,1.0,1.0,N/A,1
+9af9a8ed549e,Human only,50,0,50,0,0,1.0,N/A,0.0,0
+f5fd2edf9790,Cat on chair,50,50,0,0,0,1.0,1.0,N/A,1
+f8e36061e29e,Multiple pets,50,50,0,0,0,1.0,1.0,N/A,1

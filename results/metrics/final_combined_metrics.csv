@@ -1,0 +1,2 @@
+samples,TP,TN,FP,FN,agreement,violation_recall,violation_precision,false_violation_rate,balanced_accuracy,f1
+250,158,90,0,2,0.992,0.9875,1.0,0.0,0.99375,0.9937106918238994

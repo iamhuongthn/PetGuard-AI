@@ -1,0 +1,35 @@
+{
+  "polygon": [
+    [
+      352,
+      58
+    ],
+    [
+      781,
+      49
+    ],
+    [
+      792,
+      494
+    ],
+    [
+      367,
+      492
+    ]
+  ],
+  "label": "Sofa or furniture",
+  "zone_mode": "overlap",
+  "size": [
+    960,
+    506
+  ],
+  "video_name": "6853902-uhd_4096_2160_25fps.mp4",
+  "revision": 1,
+  "source_sha256": "4f44b8d0858bc4320c6a23992b6a62c94de7a3c08308cb4cae5e40ece488b36d",
+  "weights": "yolov8s.pt",
+  "confidence": 0.35,
+  "imgsz": 960,
+  "confirm_frames": 5,
+  "clear_frames": 5,
+  "overlap_threshold": 0.2
+}

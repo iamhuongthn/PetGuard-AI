@@ -1,0 +1,24 @@
+{
+  "run_id": "1dcc1b569fe5",
+  "source_sha256": "3c1601756b7cd4cacb4a43fc426eef03a90e9a4d848ec0d1c671976b1e5408f9",
+  "source_name": "854179-hd_1920_1080_25fps.mp4",
+  "polygon": [
+    [
+      56,
+      177
+    ],
+    [
+      354,
+      172
+    ],
+    [
+      354,
+      459
+    ],
+    [
+      54,
+      474
+    ]
+  ],
+  "hash_matches_original_run": true
+}

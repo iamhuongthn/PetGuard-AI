@@ -8,7 +8,7 @@ def fmt(v): return f'{v:.2%}' if math.isfinite(v) else 'N/A'
 
 def evaluate(path,out,run=None):
     out=Path(out);out.mkdir(parents=True,exist_ok=True)
-    df=pd.read_csv(path)
+    df=pd.read_csv(path,dtype={'video_id':str})
     required={'sample_id','expected_zone_status'}
     if not required.issubset(df): raise ValueError('Missing label columns')
     if df.sample_id.isna().any() or df.sample_id.duplicated().any(): raise ValueError('Sample IDs must be unique')

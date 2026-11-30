@@ -1,0 +1,6 @@
+run_id,scenario,samples,exact,under,over,exact_agreement
+1dcc1b569fe5,Mixed floor,50,34,15,1,0.68
+5d0653c6ce00,Dog on sofa,50,50,0,0,1.0
+9af9a8ed549e,Human only,50,50,0,0,1.0
+f5fd2edf9790,Cat on chair,50,50,0,0,1.0
+f8e36061e29e,Multiple pets,50,37,7,6,0.74

@@ -1,0 +1,24 @@
+{
+  "run_id": "f5fd2edf9790",
+  "source_sha256": "4f44b8d0858bc4320c6a23992b6a62c94de7a3c08308cb4cae5e40ece488b36d",
+  "source_name": "6853902-uhd_4096_2160_25fps.mp4",
+  "polygon": [
+    [
+      352,
+      58
+    ],
+    [
+      781,
+      49
+    ],
+    [
+      792,
+      494
+    ],
+    [
+      367,
+      492
+    ]
+  ],
+  "hash_matches_original_run": true
+}

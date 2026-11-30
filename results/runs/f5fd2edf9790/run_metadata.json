@@ -1,0 +1,32 @@
+{
+  "environment": {
+    "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "packages": {
+      "ultralytics": "8.4.218",
+      "opencv-python": "5.0.0.93",
+      "opencv-python-headless": "5.0.0.93",
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "gradio": "5.50.0",
+      "Pillow": "11.3.0",
+      "torch": "2.14.1+cpu",
+      "pytest": "8.4.2",
+      "tabulate": "0.9.0"
+    },
+    "ffmpeg": "ffmpeg version 6.1.1-3ubuntu5 Copyright (c) 2000-2023 the FFmpeg developers"
+  },
+  "model_sha256": "1f47a78bf100391c2a140b7ac73a1caae18c32779be7d310658112f7ac9aa78a",
+  "summary": {
+    "frames": 223,
+    "events": 1,
+    "avg_ms": 798.39,
+    "p95_ms": 1138.76,
+    "processing_fps": 1.25,
+    "wall_seconds": 184.39,
+    "end_to_end_fps": 1.21,
+    "output": "/content/PetGuard-AI/results/runs/f5fd2edf9790/annotated.mp4",
+    "csv": "/content/PetGuard-AI/results/runs/f5fd2edf9790/events.csv",
+    "predictions_csv": "/content/PetGuard-AI/results/runs/f5fd2edf9790/frame_predictions.csv"
+  }
+}

@@ -1,7 +1,6 @@
-run_id,predicted_events,alert_frames,independent_event_labels
-1c1102d710f9,1,4,not available
-65e44abd29a1,0,,not available
-a536b4f9f63d,2,149;165,not available
-b75cb2a3412b,1,4,not available
-e5136306a1a8,1,4,not available
-e7aee7a13672,1,145,not available
+run_id,scenario,predicted_events,confirmation_frames,ground_truth_status,event_precision,event_recall
+1dcc1b569fe5,Mixed floor,1,145,Pending full original footage review,N/A,N/A
+5d0653c6ce00,Dog on sofa,1,4,Pending full original footage review,N/A,N/A
+9af9a8ed549e,Human only,0,,Pending full original footage review,N/A,N/A
+f5fd2edf9790,Cat on chair,1,4,Pending full original footage review,N/A,N/A
+f8e36061e29e,Multiple pets,1,4,Pending full original footage review,N/A,N/A
