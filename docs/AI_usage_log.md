@@ -1,24 +1,22 @@
 # AI Usage Log
 
-This document records the use of AI tools as reference and support resources during development of the PetGuard AI course project.
+**Project:** PetGuard AI | ITAI 1378  
+**Tool:** ChatGPT
 
-## Midterm - The Blueprint
+AI supported planning, implementation, troubleshooting, evaluation and communication. The following records describe the assistance and resulting project decisions.
 
-### ChatGPT
+| # | Activity | AI assistance | What was retained or changed |
+|---:|---|---|---|
+| 1 | Blueprint | Reviewed feasibility and proposed a detection pipeline. | Retained restricted area monitoring and a fixed camera scope. |
+| 2 | Model selection | Helped interpret YOLOv8n and YOLOv8s comparison results. | Selected YOLOv8s for higher measured recall; retained the unmet recall targets and latency tradeoff. |
+| 3 | Spatial reasoning | Suggested separate geometry for floor and furniture occupancy. | Used bottom center and bounding box overlap rules instead of one universal rule. |
+| 4 | Temporal logic | Reviewed alert confirmation and duplicate event risks. | Retained consecutive frame confirmation and clarified scene occupancy rather than individual tracking. |
+| 5 | Evaluation design | Identified bias from labeling annotated predictions. | Used original frames with polygon overlays for review. |
+| 6 | Metrics | Assisted with confusion matrices, aggregate metrics and runtime comparisons. | Used saved evaluation records and distinguished detector recall from spatial agreement. |
+| 7 | Coding assistance and troubleshooting | Provided Python code examples, assisted with debugging, and suggested implementation improvements for reference and technical review. |
 
-ChatGPT was used as a supporting and reference tool during the Midterm project work.
+## Learning and accountability
 
-AI assistance included:
+The main lesson is to evaluate the application decision separately from model performance. Spatial geometry and temporal logic introduce their own limitations, and reproducible evidence matters more than confidence scores alone.
 
-- brainstorming and refining the project concept;
-- reviewing project scope and feasibility;
-- providing references and explanations for computer vision concepts;
-- providing sample Python code and troubleshooting suggestions for reference;
-- reviewing documentation for clarity and organization; and
-- assisting with presentation visuals and wording.
-
-All project decisions, implementation, testing, and submitted results were reviewed and verified by the team.
-
-## Ongoing Use
-
-This log will be updated as needed during Final project development to document additional AI-assisted reference or support activities.
+AI contributed code suggestions, analysis and documentation. The team is responsible for verifying the implementation, reviewing labels and explaining submitted work. Event accuracy and proposed production capabilities are not presented as validated results.
